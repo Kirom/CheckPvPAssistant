@@ -102,8 +102,7 @@ Update region detection to handle edge cases
 
 1. **Update documentation** if needed
 2. **Test thoroughly** in different scenarios
-3. **Update CHANGELOG.md** with your changes
-4. **Create the pull request** with:
+3. **Create the pull request** with:
    - Clear title and description
    - Reference any related issues
    - Screenshots/videos if UI changes

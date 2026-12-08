@@ -217,8 +217,7 @@ Realm names are automatically translated from WoW's internal format to Check-PvP
 The project uses GitHub Actions for:
 - **Automated testing** on every push/PR
 - **Multi-platform releases** to CurseForge, Wago, and WowUp
-- **Version management** and changelog generation
-- **Package validation** and integrity checking
+- **Changelogs** published from the release notes
 
 ### Project Structure
 ```
@@ -230,7 +229,7 @@ CheckPvPAssistant/
 │   ├── images/                     # Image files
 │   └── README.md                   # Image documentation
 ├── ReleaseNotes/                   # Release notes for each version
-├── scripts/                        # Scripts for automated testing, release, and package validation
+├── scripts/                        # Release script
 ├── src/
 │   ├── config.lua                  # Configuration management and version detection
 │   ├── db/
@@ -247,7 +246,6 @@ CheckPvPAssistant/
 │   ├── events.lua                  # Event handling coordination
 │   ├── commands.lua                # Slash command handling
 │   └── core.lua                    # Main initialization and coordination
-├── CHANGELOG.md                    # Version history and changes
 ├── README.md                       # This file
 ├── LICENSE                         # License file
 └── TODO.md                         # Future development plans
@@ -288,7 +286,7 @@ See [`assets/README.md`](./assets/README.md) for detailed image requirements and
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for a detailed list of all changes and updates. 
+See [ReleaseNotes](./ReleaseNotes) for the changes in each version.
 
 ## Troubleshooting
 
