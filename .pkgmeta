@@ -13,7 +13,6 @@ ignore:
   - assets
   - docs
   - scripts
-  - package.json
   - .github
   - .gitignore
   - .pkgmeta

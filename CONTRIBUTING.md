@@ -136,17 +136,15 @@ scripts/release.sh [VERSION] [options]
 | `-h`, `--help` | Show usage |
 
 The TOC files are the source of truth for interface versions; the script derives
-`package.json` (`version`, `wow.interface`, `distribution.curseforge.gameVersions`)
-and the README badge from them.
+the README badge from them. The addon version comes from the git tag.
 
 #### What it does
 
 1. Bumps interface versions in both TOC files (if `--retail`/`--classic` given)
-2. Syncs `package.json` and the README Game Version badge
-3. Bumps the `package.json` version
-4. Scaffolds `ReleaseNotes/v<version>.md` (skipped if it already exists, so you
+2. Syncs the README Game Version badge
+3. Scaffolds `ReleaseNotes/v<version>.md` (skipped if it already exists, so you
    can pre-write detailed notes)
-5. Commits, tags `v<version>`, and pushes — triggering the release pipeline
+4. Commits, tags `v<version>`, and pushes — triggering the release pipeline
 
 #### Examples
 
