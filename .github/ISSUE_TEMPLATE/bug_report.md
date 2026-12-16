@@ -1,9 +1,9 @@
 ---
 name: Bug Report
-about: Create a report to help us improve CheckPvPAssistant
+about: Create a report to help me improve Check-PvP Assistant
 title: '[BUG] '
 labels: bug
-assignees: ''
+assignees: 'Kirom'
 ---
 
 ## Bug Description

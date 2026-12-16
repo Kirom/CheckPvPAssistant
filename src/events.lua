@@ -10,6 +10,9 @@ local eventFrame = CreateFrame("Frame")
 local function InitializeAddon()
     ns.utils.DebugPrint("Initializing addon...")
     ns.menu.RegisterMenuHooks()
+
+    -- Unregister this event since we only need it once
+    eventFrame:UnregisterEvent("ADDON_LOADED")
 end
 
 -- Event handling function

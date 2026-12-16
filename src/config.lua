@@ -1,4 +1,4 @@
--- CheckPvPAssistant Configuration
+-- Check-PvP Assistant Configuration
 -- This file contains user-configurable settings for the addon
 
 local _, ns = ...
@@ -63,9 +63,11 @@ function ns.SetConfig(key, value)
         CheckPvPAssistantDB[key] = value
 
         -- Refresh options panel
-        ns.options.RefreshOptionsPanel()
+        if ns.options and ns.options.RefreshOptionsPanel then
+            ns.options.RefreshOptionsPanel()
+        end
     else
-        print("|cffff0000CheckPvP Assistant:|r Unknown config key:", key)
+        print("|cffff0000Check-PvP Assistant:|r Unknown config key:", key)
     end
 end
 
@@ -81,7 +83,9 @@ configFrame:SetScript("OnEvent", function(_, _, addonName)
         LoadUserConfig()
 
         -- Refresh options panel (delay to ensure it's created)
-        C_Timer.After(0.1, ns.options.RefreshOptionsPanel)
+        if ns.options and ns.options.RefreshOptionsPanel then
+            C_Timer.After(0.1, ns.options.RefreshOptionsPanel)
+        end
 
         configFrame:UnregisterEvent("ADDON_LOADED")
     end

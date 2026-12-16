@@ -64,7 +64,7 @@ local function CreateOptionsPanel()
 
     -- Auto-close checkbox
     local autoCloseCheck = CreateFrame(
-        "CheckButton", "CheckPvPAutoCloseCheck", panel,"InterfaceOptionsCheckButtonTemplate"
+        "CheckButton", "CheckPvPAutoCloseCheck", panel, "InterfaceOptionsCheckButtonTemplate"
     )
     autoCloseCheck:SetPoint("TOPLEFT", panel, "TOPLEFT", PADDING, yOffset)
     autoCloseCheck.Text:SetText("Auto-close dialog after copying")

@@ -6,7 +6,7 @@ ns.utils = {}
 -- Debug print function
 function ns.utils.DebugPrint(...)
     if ns.config.DEBUG then
-        print("|cff00ff00CheckPvP:|r", ...)
+        print("|cff00ff00Check-PvP Assistant:|r", ...)
     end
 end
 

@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Release helper script for CheckPvPAssistant
+# Release helper script for Check-PvP Assistant
 #
 # Automates the full release flow:
 #   1. (optional) Bump Retail/Classic interface versions in both TOC files
@@ -27,15 +27,6 @@
 
 set -e
 
-# Portable in-place sed (BSD/macOS requires -i '', GNU requires -i)
-sed_inplace() {
-    if sed --version >/dev/null 2>&1; then
-        sed -i "$@"
-    else
-        sed -i '' "$@"
-    fi
-}
-
 # Colors for output
 RED='\033[0;31m'
 GREEN='\033[0;32m'
@@ -43,8 +34,19 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
+# Portable in-place sed (BSD/macOS requires -i '', GNU requires -i)
+sed_i() {
+    if sed --version >/dev/null 2>&1; then
+        sed -i "$@"
+    else
+        sed -i '' "$@"
+    fi
+}
+
 RETAIL_TOC="CheckPvPAssistant.toc"
 CLASSIC_TOC="CheckPvPAssistant_Classic.toc"
+REPO_URL="https://github.com/Kirom/CheckPvPAssistant"
+DISCORD_URL="http://discord.gg/8wWePHZYwT"
 
 # ---------------------------------------------------------------------------
 # Argument parsing
@@ -79,7 +81,7 @@ while [[ $# -gt 0 ]]; do
     esac
 done
 
-echo -e "${BLUE}🚀 CheckPvPAssistant Release Helper${NC}"
+echo -e "${BLUE}🚀 Check-PvP Assistant Release Helper${NC}"
 echo "======================================="
 
 confirm() {
@@ -136,14 +138,14 @@ set_toc_interface() {
     if [ ! -f "$toc_file" ]; then
         echo -e "${RED}❌ $toc_file not found!${NC}"; exit 1
     fi
-    sed_inplace "s/^## Interface:.*/## Interface: ${new_interface}/" "$toc_file"
+    sed_i "s/^## Interface:.*/## Interface: ${new_interface}/" "$toc_file"
     echo -e "${GREEN}✅ ${toc_file}: Interface -> ${new_interface}${NC}"
 }
 
 update_interface_versions_in_readme() {
     local retail_version=$1 classic_version=$2 readme_file="README.md"
     [ -f "$readme_file" ] || { echo -e "${RED}❌ README.md not found!${NC}"; return 1; }
-    local new_badge="[![Interface Version](https://img.shields.io/badge/Game%20Version-${retail_version}%20|%20${classic_version}-brightgreen)](https://github.com/Kirom/CheckPvPAssistant)"
+    local new_badge="[![Interface Version](https://img.shields.io/badge/Game%20Version-${retail_version}%20|%20${classic_version}-brightgreen)](${REPO_URL})"
     awk -v new_badge="$new_badge" '
         /\[!\[Interface Version\]/ { print new_badge; next }
         { print }
@@ -171,7 +173,7 @@ create_release_notes() {
     fi
 
     cat > "$notes_file" <<EOF
-# CheckPvPAssistant v${version} Release Notes
+# Check-PvP Assistant v${version} Release Notes
 
 **Release Date:** ${date_str}
 **Type:** ${release_type}
@@ -187,8 +189,8 @@ ${change_body}
 
 ## 📞 **Support**
 
-- **Discord**: [Join our Discord server](http://discord.gg/8wWePHZYwT)
-- **GitHub Issues**: [CheckPvPAssistant Issues](https://github.com/Kirom/CheckPvPAssistant/issues)
+- **Discord**: [Join our Discord server](${DISCORD_URL})
+- **GitHub Issues**: [GitHub Issues](${REPO_URL}/issues)
 - **Documentation**: Full documentation available in the repository
 
 ---

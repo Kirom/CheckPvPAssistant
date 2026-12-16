@@ -1,6 +1,6 @@
 ---
 name: Feature Request
-about: Suggest an idea for CheckPvPAssistant
+about: Suggest an idea for Check-PvP Assistant
 title: '[FEATURE] '
 labels: enhancement
 assignees: ''

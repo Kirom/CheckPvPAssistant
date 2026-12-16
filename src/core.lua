@@ -1,6 +1,6 @@
 local _, ns = ...
 
--- CheckPvPAssistant Core - Main initialization and coordination
+-- Check-PvP Assistant Core - Main initialization and coordination
 -- This file coordinates all addon modules and handles initialization
 
 -- Initialize all addon components
@@ -17,5 +17,3 @@ end
 
 -- Start initialization
 Initialize()
-
-

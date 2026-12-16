@@ -96,7 +96,6 @@ end
 
 -- Get name and realm from menu context
 local function GetNameRealmForMenu(owner, rootDescription, contextData)
-
     -- Handle LFG list info
     if not contextData then
         local tagType = validTags[rootDescription.tag]
@@ -246,7 +245,7 @@ function ns.menu.RegisterMenuHooks()
         end)
 
         if success then
-            ns.utils.DebugPrint("|cff00ff00Check-PvP Assistant|r: Menu hooks registered successfully!")
+            ns.utils.DebugPrint("Menu hooks registered successfully!")
             return true
         else
             print(

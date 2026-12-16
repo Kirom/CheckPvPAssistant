@@ -1,10 +1,10 @@
-# Contributing to CheckPvPAssistant
+# Contributing to Check-PvP Assistant
 
-Thank you for your interest in contributing to CheckPvPAssistant! This document provides guidelines for contributing to the project.
+Thank you for your interest in contributing to Check-PvP Assistant! This document provides guidelines for contributing to the project.
 
 ## Code of Conduct
 
-This project adheres to a code of conduct that we expect all contributors to follow:
+This project adheres to a code of conduct that I expect all contributors to follow:
 
 - Be respectful and inclusive
 - Focus on constructive feedback
@@ -227,4 +227,4 @@ If you have questions about contributing:
 3. Join our Discord server
 4. Contact the maintainers
 
-Thank you for helping make CheckPvPAssistant better! 
+Thank you for helping make Check-PvP Assistant better!
