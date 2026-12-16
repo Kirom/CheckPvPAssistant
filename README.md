@@ -196,6 +196,7 @@ For quick access, you can also use these commands:
 - `/checkpvp usename` - Copy name-realm (e.g., "PlayerName-RealmName") (default)
 - `/checkpvp mode` - Show current copy mode
 - `/checkpvp autoclose` - Toggle auto-close dialog after copy
+- `/checkpvp options` - Open options panel
 
 All settings are automatically saved and will persist between game sessions.
 

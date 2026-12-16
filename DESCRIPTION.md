@@ -24,6 +24,7 @@ A World of Warcraft addon that adds convenient access to [Check-PvP.fr](https://
 *   `/checkpvp useurl` - Switch to URL mode
 *   `/checkpvp mode` - Show current copy mode
 *   `/checkpvp autoclose` - Toggle auto-close dialog after copy
+*   `/checkpvp options` - Open options panel
 
 ### **In-Game Options Menu**
 
