@@ -45,7 +45,7 @@ function ns.url.GetNameRealmFormat(name, realm)
 
     ns.utils.DebugPrint("Final name-realm: name =", name, "realm =", englishRealm)
 
-    return string.format("%s-%s", name, englishRealm)
+    return string.format(ns.utils.IS_FOREVER and "%s %s" or "%s-%s", name, englishRealm)
 end
 
 -- Get the appropriate format based on current copy mode

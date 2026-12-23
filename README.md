@@ -11,8 +11,8 @@
 [![CurseForge](https://img.shields.io/curseforge/dt/1298008?label=CurseForge&color=orange&logo=curseforge)](https://www.curseforge.com/wow/addons/check-pvp-assistant)
 [![Wago](https://img.shields.io/badge/Wago-Install-blue?)](https://addons.wago.io/addons/check-pvp-assistant)
 
-[![World of Warcraft](https://img.shields.io/badge/World%20of%20Warcraft-Midnight%20%7C%20MoP%20Classic-0084ff?&logo=battle.net)](https://worldofwarcraft.blizzard.com/ru-ru/midnight)
-[![Interface Version](https://img.shields.io/badge/Game%20Version-12.1.7%20|%205.5.4-brightgreen)](https://github.com/Kirom/CheckPvPAssistant)
+[![World of Warcraft](https://img.shields.io/badge/World%20of%20Warcraft-Midnight%20%7C%20MoP%20Classic%20%7C%20Forever-0084ff?&logo=battle.net)](https://worldofwarcraft.blizzard.com/ru-ru/midnight)
+[![Interface Version](https://img.shields.io/badge/Game%20Version-12.1.7%20|%205.5.4%20|%201.60.1-brightgreen)](https://github.com/Kirom/CheckPvPAssistant)
 [![GitHub issues](https://img.shields.io/github/issues/Kirom/CheckPvPAssistant)](https://github.com/Kirom/CheckPvPAssistant/issues)
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-7289DA?logo=discord)](http://discord.gg/8wWePHZYwT)
@@ -27,6 +27,7 @@ A World of Warcraft addon that adds convenient access to [Check-PvP.fr](https://
 - **Comprehensive coverage**: Works on LFG menu, targets, party members, raid members, guild members, friends, enemies, and yourself
 - **LFG integration**: Generate URLs for players in LFG search results and applicants
 - **Cross-realm support**: Properly handles players from different realms
+- **WoW Forever support**: Links to [forever.check-pvp.fr](https://forever.check-pvp.fr) using the character's surname
 - **Region detection**: Automatically detects your region (US, EU, KR, TW, CN)
 - **In-Game Options Menu**: Configure all settings through Interface Options → AddOns → CheckPvP Assistant
 
@@ -225,6 +226,7 @@ The project uses GitHub Actions for:
 CheckPvPAssistant/
 ├── CheckPvPAssistant.toc           # Retail addon metadata and load order
 ├── CheckPvPAssistant_Classic.toc   # MoP Classic addon metadata and load order
+├── CheckPvPAssistant_Camelot.toc   # WoW Forever addon metadata and load order
 ├── .github/                        # GitHub Actions configuration
 ├── assets/                         # Images and screenshots
 │   ├── images/                     # Image files

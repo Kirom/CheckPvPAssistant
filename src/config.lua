@@ -28,6 +28,9 @@ local function GetBaseURL()
     if projectID == 19 then -- WOW_PROJECT_MISTS_CLASSIC
         -- Mists of Pandaria Classic
         return "https://check-pvp-classic.fr"
+    elseif projectID == 18 then -- WOW_PROJECT_CAMELOT
+        -- WoW Forever
+        return "https://forever.check-pvp.fr"
     elseif projectID == 1 then -- WOW_PROJECT_MAINLINE
         -- Retail (TWW and future expansions)
         return "https://check-pvp.fr"

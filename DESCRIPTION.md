@@ -14,7 +14,7 @@ A World of Warcraft addon that adds convenient access to [Check-PvP.fr](https://
 *   **Realm translation**: Converts internal realm names to Check-PvP.fr format
 *   **Dual Copy Modes**: Switch between name-realm mode (default) and full URL mode
 *   **Persistent settings**: Your copy mode preference is saved between sessions
-*   **Version-Specific URLs**: Automatically uses the correct Check-PvP URL for your game version
+*   **Version-Specific URLs**: Automatically uses the correct Check-PvP URL for your game version (Retail, MoP Classic or WoW Forever)
 *   **In-Game Options Menu**: Configure all settings through Interface Options → AddOns → CheckPvP Assistant
 
 ### **Available Slash Commands**
